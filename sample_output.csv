@@ -1,0 +1,4 @@
+domain,registered,create_date,age_days,registrar,registrant_country,is_new,closest_watch_domain,lookalike_distance,is_lookalike,risk_flag,error
+paypa1-secure.com,True,2026-08-05,13,Fake Registrar Inc,Unknown,True,paypal.com,1,True,True,
+microsoft.com,True,1991-05-02,12892,MarkMonitor,United States,False,microsoft.com,0,False,False,
+random-blog-example.com,True,2020-01-10,2412,GoDaddy,United States,False,paypal.com,4,False,False,
