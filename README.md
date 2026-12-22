@@ -7,7 +7,7 @@ A simple tool that checks a list of domains and tells you which ones look suspic
 You give it a list of domains (for example, ones you've seen in emails, or ones you're worried about). It checks two things for each one:
 
 1. **How new is it?** Domains used for phishing are usually registered days or weeks before they're used.
-2. **How similar is it to a brand you care about?** Something like `paypa1.com` is designed to look like `paypal.com` at a quick glance.
+2. **How similar is it to a brand you care about?** Something like `paypa1.com` is designed to look like `paypal.com` at a quick glance. Your exact brand name on another ending (`paypal.net`) or inside a longer name (`paypal-support.com`) also counts as a lookalike.
 
 If a domain is both new AND a close lookalike, it gets marked as high risk. Everything else is marked as fine. A full report is saved to a spreadsheet file so you can review it.
 

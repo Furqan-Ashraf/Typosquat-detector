@@ -201,7 +201,15 @@ def evaluate_domain(
         closest, distance = closest_watch_match(domain, watch_domains)
         result.closest_watch_domain = closest
         result.lookalike_distance = distance
-        result.is_lookalike = distance is not None and 0 < distance <= lookalike_threshold
+        # A distance of 0 means the brand name appears unchanged: either the
+        # same name on another TLD ("yourbrand.net") or inside a longer name
+        # ("yourbrand-support.com"). Both count as lookalikes. Only a domain
+        # that is itself on the watchlist is skipped.
+        result.is_lookalike = (
+            distance is not None
+            and distance <= lookalike_threshold
+            and domain not in watch_domains
+        )
 
     # Check 2: how old is the domain?
     try:
